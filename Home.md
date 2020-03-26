@@ -213,11 +213,6 @@ Buttons on the bottom (7) perform various actions:
 
 [popup_legend]: https://i.imgur.com/NIbHRNM.png
 
-<style>
-img { width: 1em; }
-.big-picture img { width: auto; }
-</style>
-
 [32-off]: https://cimbali.github.io/CleanLinks/icons/32-off.png
 [32]: https://cimbali.github.io/CleanLinks/icons/32.png
 [clicked]: https://cimbali.github.io/CleanLinks/icons/clicked.svg
