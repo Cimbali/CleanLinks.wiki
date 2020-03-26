@@ -143,7 +143,11 @@ macOS).
 
 The popup is opened by clicking the toolbar icon and looks like this:
 
+<div class="big-picture">
+
 ![Annotated screenshot of the popup][popup_legend]
+
+</div>
 
 The toolbar icon, popup title (1), and CleanLinks logo in the top left corner of the popup (2) indicate whether the add-on is
 active ![][cleanlinks] or inactive ![][32-off] in this tab.
@@ -210,7 +214,8 @@ Buttons on the bottom (7) perform various actions:
 [popup_legend]: https://i.imgur.com/NIbHRNM.png
 
 <style>
-img[src^="https://cimbali.github.io/CleanLinks/icons/"] { width: 1em; }
+img { width: 1em; }
+.big-picture img { width: auto; }
 </style>
 
 [cleanlinks]: https://cimbali.github.io/CleanLinks/icons/CleanLinks.png
