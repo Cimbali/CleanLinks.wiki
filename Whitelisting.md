@@ -5,7 +5,7 @@ a legitimate use case might be missing from the rules.
 
 > :warning: Please keep in mind that CleanLinks always has been (and will remain for the foreseeable future) for advanced
 > users − that can tolerate sites breaking occasionally, and fixing them. Think uMatrix more than uBlock Origin.  Making good
-> default rules has to be a community effort. Even if I wanted, I couldn’t possibly keep up with all the websites.  This
+> default rules has to be a community effort: even if I wanted, I couldn’t possibly keep up with all the websites.  Thus
 > CleanLinks allows rules to be edited directly, without needing to wait for a rules or add-on update.
 
 Is there a website that is not working anymore? Maybe reloading infinitely? Here’s what you can do:
