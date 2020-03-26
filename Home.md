@@ -102,7 +102,7 @@ Is there a website that is not working anymore? Maybe reloading infinitely? Here
 
 ### 1. Whitelist the URL
 
-1. Open the CleanLinks menu by clicking on the toolbar button ![toolbar button][cleanlinks],
+1. Open the CleanLinks menu by clicking on the toolbar button ![toolbar button][32],
 2. Select the problematic link in the history,
    > :bulb: To reduce the potential candidates, click the trash icon ![trash icon][trashcan] to empty the list,
    > then the reload button ![trash icon][refresh] to reload the page.
@@ -150,7 +150,7 @@ The popup is opened by clicking the toolbar icon and looks like this:
 </div>
 
 The toolbar icon, popup title (1), and CleanLinks logo in the top left corner of the popup (2) indicate whether the add-on is
-active ![][cleanlinks] or inactive ![][32-off] in this tab.
+active ![][32] or inactive ![][32-off] in this tab.
 
 The popup’s center show the history of cleaned links (3) with original links, followed by cleaned links.
 These are prefixed with ► when redirected end ❌ when their loading was denied.
@@ -218,9 +218,6 @@ img { width: 1em; }
 .big-picture img { width: auto; }
 </style>
 
-[cleanlinks]: https://cimbali.github.io/CleanLinks/icons/CleanLinks.png
-[16-off]: https://cimbali.github.io/CleanLinks/icons/16-off.png
-[16]: https://cimbali.github.io/CleanLinks/icons/16.png
 [32-off]: https://cimbali.github.io/CleanLinks/icons/32-off.png
 [32]: https://cimbali.github.io/CleanLinks/icons/32.png
 [clicked]: https://cimbali.github.io/CleanLinks/icons/clicked.svg
