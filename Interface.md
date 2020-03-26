@@ -16,13 +16,13 @@ These are prefixed with ► when redirected end ❌ when cancelled.
 
 Filters (4) (5) are shown as boxes in the top part of the popup, allow to filter the history of cleaned links that is displayed
 below (3). There are 2 types of filters
-- Link type ((4), see [Request types](#request-types)). When enabled, show in the history requests that are respectively:
+- Link type ((4), see [Request types](Home#request-types)). When enabled, show in the history requests that are respectively:
    - ![][clicked] pages opened in the top-level frame − most likely clicked from within or outside of the browser ;
    - ![][request] document-initiated requests − typically resources such as scripts and images ;
    - ![][header] header redirects.
 
 
-- Action type (see [embedded URLs](#embedded-url-detection) and [parameter removal](#rules-and-tracking-parameters-removal)).
+- Action type (see [embedded URLs](Home#embedded-url-detection) and [parameter removal](Home#rules-and-tracking-parameters-removal)).
   When enabled, show in the history requests that have been cleaned respectively:
    - ![][skip] by skipping intermediate pages straight to the embedded URL ;
    - ![][remove] by removing parameters ;
