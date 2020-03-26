@@ -45,7 +45,11 @@ export from that page.
 macOS).
 
 
-[shield-edit]: https://cimbali.github.io/CleanLinks/icons/shield-edit.svg
-[shield-1]: https://cimbali.github.io/CleanLinks/icons/shield-1.svg
-[refresh]: https://cimbali.github.io/CleanLinks/icons/refresh.svg
+[32]: https://cimbali.github.io/CleanLinks/icons/32.png
 [onoff]: https://cimbali.github.io/CleanLinks/icons/onoff.svg
+[refresh]: https://cimbali.github.io/CleanLinks/icons/refresh.svg
+[shield-1]: https://cimbali.github.io/CleanLinks/icons/shield-1.svg
+[shield-check]: https://cimbali.github.io/CleanLinks/icons/shield-check.svg
+[shield-edit]: https://cimbali.github.io/CleanLinks/icons/shield-edit.svg
+[shield-x]: https://cimbali.github.io/CleanLinks/icons/shield-x.svg
+[trashcan]: https://cimbali.github.io/CleanLinks/icons/trashcan.svg
