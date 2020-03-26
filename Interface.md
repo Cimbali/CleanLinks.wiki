@@ -22,7 +22,7 @@ below (3). There are 2 types of filters
    - ![][header] header redirects.
 
 
-- Action type (see [embedded URLs](Home#embedded-url-detection) and [parameter removal](Home#rules-and-tracking-parameters-removal)).
+- Action type (see [embedded URLs](Home#embedded-url-detection) and [parameter removal](Home#rules)).
   When enabled, show in the history requests that have been cleaned respectively:
    - ![][skip] by skipping intermediate pages straight to the embedded URL ;
    - ![][remove] by removing parameters ;
@@ -64,11 +64,6 @@ Buttons on the bottom (7) perform various actions:
   - go to the parent rule (listed above the rules editing and above the add/save/erase buttons − in general the global rule `*.*`).
 
 
-
-[1]: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onBeforeRequest
-[2]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Location
-[3]: https://cimbali.github.io/CleanLinks/
-[4]: https://github.com/Cimbali/CleanLinks/blob/master/add-on/data/rules.json
 
 [popup_legend]: https://i.imgur.com/NIbHRNM.png
 
