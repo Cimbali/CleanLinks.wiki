@@ -223,7 +223,7 @@ Buttons on the bottom (7) perform various actions:
 [question]: https://cimbali.github.io/CleanLinks/icons/question.svg
 [refresh]: https://cimbali.github.io/CleanLinks/icons/refresh.svg
 [remove]: https://cimbali.github.io/CleanLinks/icons/remove.svg
-[replace]: https://cimbali.github.io/CleanLinks/icons/replace.png
+[replace]: https://cimbali.github.io/CleanLinks/icons/replace.svg
 [request]: https://cimbali.github.io/CleanLinks/icons/request.svg
 [settings]: https://cimbali.github.io/CleanLinks/icons/settings.svg
 [shield-1]: https://cimbali.github.io/CleanLinks/icons/shield-1.svg
