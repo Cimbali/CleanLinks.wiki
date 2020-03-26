@@ -153,7 +153,7 @@ The toolbar icon, popup title (1), and CleanLinks logo in the top left corner of
 active ![][32] or inactive ![][32-off] in this tab.
 
 The popup’s center show the history of cleaned links (3) with original links, followed by cleaned links.
-These are prefixed with ► when redirected end ❌ when their loading was denied.
+These are prefixed with ► when redirected end ❌ when cancelled.
 
 Filters (4) (5) are shown as boxes in the top part of the popup, allow to filter the history of cleaned links that is displayed
 below (3). There are 2 types of filters
