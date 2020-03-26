@@ -45,6 +45,20 @@ export from that page.
 macOS).
 
 
+### How do I completely whitelist a website?
+
+This is not recommended, it is better to identify which parameters may contain tracking values or embedded URLs and to
+selectively remove and/or whitelist those.
+
+Nevertheless, if you want to whitelist a domain fully, [edit the rule](Interface#cleanlinks-settings) as follows:
+- matching URLs:
+   - `domain`: the desired domain
+   - `path`: leave empty
+- Cleaning Actions:
+   - Whitelist query parameters: add `.*`
+   - `Allow URL inside path`: check the box
+
+
 [32]: https://cimbali.github.io/CleanLinks/icons/32.png
 [onoff]: https://cimbali.github.io/CleanLinks/icons/onoff.svg
 [refresh]: https://cimbali.github.io/CleanLinks/icons/refresh.svg
