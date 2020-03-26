@@ -1,10 +1,3 @@
-# How does CleanLinks work?
-
-CleanLinks protects your private life, by automatically detecting and skipping redirect pages, that track you on your way to the link you really wanted. Tracking parameters (e.g. utm\_\* or fbclid) are also removed.
-
-You can [test the current (master) link cleaning code online][3].
-
-
 #### Table of Contents
 - [How does CleanLinks work?](#how-does-cleanlinks-work)
    - [Request types](#request-types)
@@ -17,6 +10,13 @@ You can [test the current (master) link cleaning code online][3].
 - [CleanLinks interface](#cleanlinks-interface)
    - [CleanLinks popup](#cleanlinks-popup)
    - [CleanLinks settings](#cleanlinks-settings)
+
+# How does CleanLinks work?
+
+CleanLinks protects your private life, by automatically detecting and skipping redirect pages, that track you on your way to the link you really wanted. Tracking parameters (e.g. utm\_\* or fbclid) are also removed.
+
+You can [test the current (master) link cleaning code online][3].
+
 
 
 ## Request types
